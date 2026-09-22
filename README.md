@@ -1,22 +1,32 @@
-# create-file-action
-Github Action to create a new file from environment config
-
-## Usage with String `FILE_DATA`
-
-```workflow
-- uses: "finnp/create-file-action@master"
-      env:
-        FILE_NAME: "dir/fileName.txt"
-        FILE_DATA: "file content"
-```
-
-## Usage with base64 `FILE_BASE64`
-
-```workflow
-- uses: "finnp/create-file-action@master"
-      env:
-        FILE_NAME: "dir/fileName.txt"
-        FILE_BASE64: "ZWFzdGVyZWdnLWxvbAo="
-```
-
-Create your file with `cat filename | base64`
+{
+  "name": "Prime VIP HUB",
+  "type": "business",
+  "bio": "Curators of Premium Exotic Decorations & Luxury Interior Accents.",
+  "avatar": "https://github.com",
+  "links": [
+    {
+      "name": "Shop Exotic Living Room Accents",
+      "url": "https://linktr.ee",
+      "icon": "FaCouch",
+      "group": "Featured Collections"
+    },
+    {
+      "name": "Premium Statement Lighting",
+      "url": "https://linktr.ee",
+      "icon": "FaLightbulb",
+      "group": "Featured Collections"
+    },
+    {
+      "name": "Luxury Wall Art & Sculptures",
+      "url": "https://linktr.ee",
+      "icon": "FaPaintBrush",
+      "group": "Featured Collections"
+    },
+    {
+      "name": "Exclusive VIP US Offers",
+      "url": "https://linktr.ee",
+      "icon": "FaPercent",
+      "group": "Special Offers"
+    }
+  ]
+}
